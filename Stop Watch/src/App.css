@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f0f0f0;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+section {
+  background: #2c2c44;
+  border-radius: 16px;
+  padding: 2.5rem 3rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  width: 360px;
+}
+
+section > div {
+  font-size: 3rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 1px;
+  margin-bottom: 2rem;
+  color: #ffffff;
+}
+
+section > button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  margin: 0.3rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+  color: #fff;
+}
+
+section > button:active {
+  transform: scale(0.96);
+}
+
+section > button:nth-of-type(1) {
+  background: #4caf50;
+}
+
+section > button:nth-of-type(2) {
+  background: #f44336;
+}
+
+section > button:nth-of-type(3) {
+  background: #ff9800;
+}
+
+section > button:nth-of-type(4) {
+  background: #2196f3;
+}
+
+section > button:hover {
+  opacity: 0.85;
+}
+
+ul {
+  list-style: none;
+  margin-top: 1.5rem;
+  max-height: 180px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+ul li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #3f3f5c;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+ul li:last-child {
+  border-bottom: none;
+}
+
+ul li span {
+  color: #9e9eb8;
+  font-weight: 500;
+}
+
+ul::-webkit-scrollbar {
+  width: 6px;
+}
+
+ul::-webkit-scrollbar-thumb {
+  background: #4f4f6e;
+  border-radius: 3px;
+}
