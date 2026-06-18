@@ -1,0 +1,134 @@
+.root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans, system-ui, sans-serif);
+}
+
+.card {
+  background: #fff;
+  border: 0.5px solid rgba(0,0,0,0.12);
+  border-radius: 12px;
+  padding: 2rem 2.5rem;
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.setLabel {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #888;
+  text-align: center;
+  margin: 0;
+}
+
+.inputs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.inputGroup label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: #aaa;
+  text-transform: uppercase;
+}
+
+.inputGroup input[type='number'] {
+  width: 64px;
+  height: 48px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 500;
+  font-family: monospace;
+  border: 0.5px solid rgba(0,0,0,0.2);
+  border-radius: 8px;
+  background: #f5f5f5;
+  color: #111;
+  outline: none;
+  padding: 0;
+  -moz-appearance: textfield;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.inputGroup input[type='number']::-webkit-outer-spin-button,
+.inputGroup input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
+.inputGroup input[type='number']:focus {
+  border-color: rgba(0,0,0,0.4);
+  box-shadow: 0 0 0 3px rgba(0,0,0,0.06);
+}
+
+.colon {
+  font-size: 22px;
+  font-weight: 500;
+  color: #ccc;
+  margin-top: 18px;
+  user-select: none;
+}
+
+.display {
+  text-align: center;
+  font-family: monospace;
+  font-size: 48px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #111;
+  padding: 0.5rem 0;
+  border-radius: 8px;
+  background: #f5f5f5;
+  border: 0.5px solid rgba(0,0,0,0.08);
+  transition: color 0.2s;
+}
+
+.display.done {
+  color: #c0392b;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+}
+
+.btn {
+  height: 40px;
+  border-radius: 8px;
+  border: 0.5px solid rgba(0,0,0,0.18);
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #222;
+  transition: background 0.12s, transform 0.08s;
+  font-family: inherit;
+}
+
+.btn:hover  { background: #f0f0f0; }
+.btn:active { transform: scale(0.97); }
+
+.btnStart { border-color: #27ae6040; color: #1e8449; }
+.btnStart:hover { background: #eafaf1; }
+
+.btnStop  { border-color: #e6900040; color: #b7770d; }
+.btnStop:hover  { background: #fef9e7; }
+
+.btnReset { border-color: #e74c3c40; color: #c0392b; }
+.btnReset:hover { background: #fdedec; }
